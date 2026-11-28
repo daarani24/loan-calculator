@@ -24,6 +24,7 @@ DONE.forEach(function (file) {
   const canon = html.match(/<link rel="canonical" href="[^"]+">/g) || [];
   assert.strictEqual(canon.length, 1, file + ": needs exactly one canonical tag");
   assert.strictEqual(canon[0].match(/href="([^"]+)"/)[1], urlFor(file), file + ": canonical must be " + urlFor(file));
+  assert.ok(html.includes('<link rel="stylesheet" href="/assets/css/styles.css">'), file + ": stylesheet link is missing");
 
   const d = html.match(/<meta name="description" content="([^"]+)">/);
   assert.ok(d && d[1].length >= 70 && d[1].length <= 160, file + ": description should be 70 to 160 characters");
