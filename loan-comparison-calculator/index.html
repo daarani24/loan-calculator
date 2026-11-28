@@ -3,9 +3,58 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Loan Comparison Calculator</title>
-  <meta name="description" content="Compare two loans side by side: monthly payment, total interest and total cost.">
+  <title>Loan Comparison Calculator | EMI Loan Tools</title>
+  <meta name="description" content="Free loan comparison calculator. Compare two loans side by side: monthly payment, total interest, total cost and time to repay.">
+  <link rel="canonical" href="https://emi-loan-tools.netlify.app/loan-comparison-calculator/">
   <link rel="stylesheet" href="/assets/css/styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What should I compare when choosing between two loans?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Look at the monthly payment, the total interest, the total payment and the time to repay. The monthly payment shows whether you can afford the loan, and the total interest shows what it really costs."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Why can a lower monthly payment cost more overall?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "A longer term spreads the loan over more months, so each payment is smaller. But you pay interest for more months, so the total interest is usually higher."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I compare loans with different amounts?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes, but compare the total interest rather than the total payment. A larger loan has a larger total payment simply because you borrow more, which does not make it a worse deal."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does this calculator include fees?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. It only uses the amount, rate and term you enter. Processing fees, insurance and other charges can change which loan is cheaper, so ask each lender for the full cost."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is the lowest interest rate always the best loan?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Not always. Fees, prepayment rules, whether the rate is fixed or floating, and the lender itself also matter. Use the lowest total cost as a guide, then check the full terms."
+        }
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to calculator</a>
@@ -156,6 +205,48 @@
       </div>
 
       <p class="note">Results are estimates for fixed-rate loans. A lender's offer may differ because of fees and rate changes. If the two loan amounts are different, compare total interest rather than total payment. This is not financial advice.</p>
+    </section>
+        <section class="content prose" aria-label="About this calculator">
+      <h2>How to compare two loans</h2>
+      <p>When you have two loan offers, the monthly payment alone does not tell you which is better. This calculator puts both loans side by side. Enter the amount, the yearly interest rate and the term for Loan A and Loan B. The table then shows the monthly payment, the total interest, the total payment and the time to repay for each loan, plus the difference between them. A short sentence above the table says which loan has the lower total interest.</p>
+      <p>Both loans are treated as fixed-rate loans with equal monthly payments. Fees, insurance and other charges are not included.</p>
+
+      <h2>A worked example</h2>
+      <p>Take two loans of ₹25,00,000 over 20 years. Loan A has a rate of 9% and Loan B has a rate of 8.5%. These are the starting values in the ₹ INR comparison above.</p>
+      <ul>
+        <li>Loan A has a monthly payment of about ₹22,493, and Loan B about ₹21,696. That is about ₹800 less each month with Loan B.</li>
+        <li>Loan A costs about ₹29 lakh in total interest, and Loan B about ₹27.1 lakh.</li>
+        <li>So Loan B costs about ₹1.9 lakh less in interest. A difference of only half a percentage point adds up to a lot over 20 years.</li>
+      </ul>
+      <p>Now type 25 in the term box for Loan B. Its payment falls to about ₹20,131, which is about ₹2,362 lower than Loan A. But its total interest rises to about ₹35.4 lakh, which is about ₹6.4 lakh more than Loan A. A lower payment can hide a higher total cost.</p>
+
+      <h2>What to look at before you choose</h2>
+      <ul>
+        <li><strong>Total interest.</strong> This is the true cost of borrowing, and the best number to compare, especially when the loan amounts differ.</li>
+        <li><strong>Monthly payment.</strong> Check that it fits your budget with room to spare.</li>
+        <li><strong>Time to repay.</strong> A shorter loan costs less in total but needs a bigger payment.</li>
+        <li><strong>The real rate.</strong> If one lender quotes a flat rate, convert it first with the <a href="/flat-to-reducing-rate-converter/">flat rate to reducing rate converter</a>.</li>
+        <li><strong>Fees and rules.</strong> Processing fees, prepayment charges and fixed or floating rates are not part of this comparison, so ask each lender.</li>
+        <li><strong>Extra payments.</strong> If you plan to pay early, the <a href="/loan-prepayment-calculator/">loan prepayment calculator</a> shows how much it could save.</li>
+      </ul>
+      <p>To see the full schedule for either loan, enter it in the general <a href="/emi-calculator/">EMI calculator</a>.</p>
+
+      <h2>Frequently asked questions</h2>
+
+      <h3>What should I compare when choosing between two loans?</h3>
+      <p>Look at the monthly payment, the total interest, the total payment and the time to repay. The monthly payment shows whether you can afford the loan, and the total interest shows what it really costs.</p>
+
+      <h3>Why can a lower monthly payment cost more overall?</h3>
+      <p>A longer term spreads the loan over more months, so each payment is smaller. But you pay interest for more months, so the total interest is usually higher.</p>
+
+      <h3>Can I compare loans with different amounts?</h3>
+      <p>Yes, but compare the total interest rather than the total payment. A larger loan has a larger total payment simply because you borrow more, which does not make it a worse deal.</p>
+
+      <h3>Does this calculator include fees?</h3>
+      <p>No. It only uses the amount, rate and term you enter. Processing fees, insurance and other charges can change which loan is cheaper, so ask each lender for the full cost.</p>
+
+      <h3>Is the lowest interest rate always the best loan?</h3>
+      <p>Not always. Fees, prepayment rules, whether the rate is fixed or floating, and the lender itself also matter. Use the lowest total cost as a guide, then check the full terms.</p>
     </section>
   </main>
 
